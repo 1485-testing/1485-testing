@@ -921,7 +921,8 @@
     "location": "하남시 덕풍동",
     "service": "누수수리",
     "slug": "하남시-덕풍동-누수수리",
-    "used": false
+    "used": true,
+    "usedDate": "2026-11-29"
   },
   {
     "id": "kw-131",
