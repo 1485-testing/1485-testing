@@ -177,7 +177,8 @@
     "location": "강동구 길동",
     "service": "환풍기교체",
     "slug": "강동구-길동-환풍기교체",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-06"
   },
   {
     "id": "kw-026",
