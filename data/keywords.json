@@ -1262,7 +1262,8 @@
     "location": "광진구 구의동",
     "service": "바닥보수",
     "slug": "광진구-구의동-바닥보수",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-07"
   },
   {
     "id": "kw-178",
