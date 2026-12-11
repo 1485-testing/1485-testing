@@ -423,7 +423,8 @@
     "location": "강동구 고덕동",
     "service": "타일시공",
     "slug": "강동구-고덕동-타일시공",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-11"
   },
   {
     "id": "kw-060",
