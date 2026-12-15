@@ -119,7 +119,8 @@
     "location": "강동구 성내동",
     "service": "바닥보수",
     "slug": "강동구-성내동-바닥보수",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-15"
   },
   {
     "id": "kw-018",
