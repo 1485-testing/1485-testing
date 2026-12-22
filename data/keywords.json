@@ -251,7 +251,8 @@
     "location": "강동구 암사동",
     "service": "환풍기교체",
     "slug": "강동구-암사동-환풍기교체",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-22"
   },
   {
     "id": "kw-036",
