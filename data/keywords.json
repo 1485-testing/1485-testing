@@ -498,7 +498,8 @@
     "location": "강동구 상일동",
     "service": "타일시공",
     "slug": "강동구-상일동-타일시공",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-23"
   },
   {
     "id": "kw-070",
