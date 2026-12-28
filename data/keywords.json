@@ -1200,7 +1200,8 @@
     "location": "송파구 오금동",
     "service": "전체인테리어",
     "slug": "송파구-오금동-전체인테리어",
-    "used": false
+    "used": true,
+    "usedDate": "2026-12-28"
   },
   {
     "id": "kw-167",
